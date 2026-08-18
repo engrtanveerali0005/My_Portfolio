@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tanveer Ali is a Flutter Developer, Full Stack Web Developer, Networking Engineer, and UI/UX Designer building modern apps, websites, and digital systems.">
+  <meta name="keywords" content="Tanveer Ali, Flutter Developer, Full Stack Developer, UI UX Designer, Networking Engineer, Laravel, Firebase, Portfolio">
+  <meta name="author" content="Tanveer Ali">
+  <meta name="theme-color" content="#0F172A">
+  <meta property="og:title" content="Tanveer Ali - Premium Portfolio">
+  <meta property="og:description" content="Modern apps, beautiful websites, and smart digital solutions by Tanveer Ali.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-card.svg">
+  <title>Tanveer Ali | Flutter Developer & Full Stack Web Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="loader" aria-live="polite" aria-label="Loading portfolio">
+    <div class="loader-mark">TA</div>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#home" class="brand magnetic" aria-label="Tanveer Ali home">
+        <span>TA</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="nav-panel">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle magnetic" type="button" aria-label="Toggle dark and light mode">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="floating-shape shape-a" aria-hidden="true"></div>
+      <div class="floating-shape shape-b" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal-text">Premium Digital Portfolio</p>
+          <h1 class="reveal-text">Tanveer Ali</h1>
+          <h2><span class="typing"></span></h2>
+          <p class="hero-tagline">Building Modern Apps, Beautiful Websites & Smart Digital Solutions.</p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary magnetic ripple"><i class="fa-solid fa-layer-group"></i> View Work</a>
+            <a href="#contact" class="btn btn-secondary magnetic ripple"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+          </div>
+          <div class="hero-meta" aria-label="Professional highlights">
+            <span><i class="fa-solid fa-mobile-screen"></i> Flutter</span>
+            <span><i class="fa-solid fa-code"></i> Full Stack</span>
+            <span><i class="fa-solid fa-network-wired"></i> Networking</span>
+          </div>
+        </div>
+        <div class="hero-visual" data-tilt>
+          <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=80" alt="Developer workspace with app design screens" loading="eager">
+          <div class="status-card">
+            <strong>Available for projects</strong>
+            <span>Mobile apps, web systems, Firebase, Laravel, networks</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading" data-aos="fade-up">
+        <span>About</span>
+        <h2>Design-minded engineering for real products.</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-panel about-card" data-aos="fade-right">
+          <p>Hi, I'm Tanveer Ali, a passionate Flutter Developer, Full Stack Web Developer, and Networking Engineer with strong expertise in creating modern mobile applications, responsive websites, Firebase-powered systems, Laravel backends, and professional UI/UX designs.</p>
+          <p>I enjoy solving real-world problems through technology and continuously learning new tools and frameworks. My goal is to build fast, secure, scalable, and visually impressive digital products.</p>
+          <div class="about-tags">
+            <span>Fast</span>
+            <span>Secure</span>
+            <span>Scalable</span>
+            <span>Accessible</span>
+          </div>
+        </article>
+        <div class="profile-stack" data-aos="fade-left">
+          <div class="profile-card glass-panel">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Modern software development desk" loading="lazy">
+          </div>
+          <div class="quick-info glass-panel">
+            <span><i class="fa-solid fa-location-dot"></i> Pakistan</span>
+            <span><i class="fa-solid fa-graduation-cap"></i> BS Information Technology</span>
+            <span><i class="fa-solid fa-shield-halved"></i> CCNA Networking</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-heading" data-aos="fade-up">
+        <span>Skills</span>
+        <h2>A practical toolkit across apps, web, data, and networks.</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card glass-panel" data-aos="zoom-in"><i class="fa-solid fa-code"></i><h3>Programming</h3><p>HTML5, CSS3, JavaScript, PHP, Dart</p><div class="progress"><span style="--level:92%"></span></div></article>
+        <article class="skill-card glass-panel" data-aos="zoom-in" data-aos-delay="80"><i class="fa-brands fa-flutter"></i><h3>Frameworks</h3><p>Flutter, Laravel, Firebase, Tailwind CSS</p><div class="progress"><span style="--level:90%"></span></div></article>
+        <article class="skill-card glass-panel" data-aos="zoom-in" data-aos-delay="160"><i class="fa-solid fa-database"></i><h3>Database</h3><p>MySQL, Firestore</p><div class="progress"><span style="--level:84%"></span></div></article>
+        <article class="skill-card glass-panel" data-aos="zoom-in" data-aos-delay="240"><i class="fa-solid fa-screwdriver-wrench"></i><h3>Tools</h3><p>Git, GitHub, VS Code, Android Studio, Figma</p><div class="progress"><span style="--level:88%"></span></div></article>
+        <article class="skill-card glass-panel" data-aos="zoom-in" data-aos-delay="320"><i class="fa-solid fa-network-wired"></i><h3>Networking</h3><p>CCNA, Routing, Switching, VLAN, OSPF, BGP, Security</p><div class="progress"><span style="--level:86%"></span></div></article>
+        <article class="skill-card glass-panel" data-aos="zoom-in" data-aos-delay="400"><i class="fa-solid fa-people-group"></i><h3>Professional</h3><p>Leadership, Team Work, Communication, Problem Solving</p><div class="progress"><span style="--level:89%"></span></div></article>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading" data-aos="fade-up">
+        <span>Services</span>
+        <h2>End-to-end digital delivery from idea to maintainable system.</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card glass-panel" data-aos="fade-up"><i class="fa-solid fa-mobile-screen-button"></i><h3>Flutter App Development</h3><p>High-quality Android and cross-platform app interfaces with Firebase-ready architecture.</p></article>
+        <article class="service-card glass-panel" data-aos="fade-up"><i class="fa-solid fa-globe"></i><h3>Responsive Website Development</h3><p>Fast, accessible, SEO-friendly websites designed for desktop, tablet, and mobile.</p></article>
+        <article class="service-card glass-panel" data-aos="fade-up"><i class="fa-brands fa-laravel"></i><h3>Laravel Backend Development</h3><p>Secure APIs, admin panels, authentication, and maintainable server-side workflows.</p></article>
+        <article class="service-card glass-panel" data-aos="fade-up"><i class="fa-solid fa-fire"></i><h3>Firebase Integration</h3><p>Authentication, Firestore, real-time data, storage, and cloud-connected app features.</p></article>
+        <article class="service-card glass-panel" data-aos="fade-up"><i class="fa-solid fa-plug"></i><h3>API Integration</h3><p>Clean integration with third-party platforms, payment flows, and custom business services.</p></article>
+        <article class="service-card glass-panel" data-aos="fade-up"><i class="fa-solid fa-pen-nib"></i><h3>UI/UX Design</h3><p>Modern layouts, interaction flows, and design systems built for clarity and trust.</p></article>
+        <article class="service-card glass-panel" data-aos="fade-up"><i class="fa-solid fa-table"></i><h3>Database Design</h3><p>Reliable schema planning for MySQL and Firestore-backed products.</p></article>
+        <article class="service-card glass-panel" data-aos="fade-up"><i class="fa-solid fa-router"></i><h3>Networking Solutions</h3><p>Routing, switching, VLAN design, OSPF, BGP, and network security support.</p></article>
+        <article class="service-card glass-panel" data-aos="fade-up"><i class="fa-solid fa-headset"></i><h3>Technical Support</h3><p>System maintenance, troubleshooting, deployment support, and performance improvements.</p></article>
+      </div>
+    </section>
+
+    <section class="section portfolio" id="portfolio">
+      <div class="section-heading" data-aos="fade-up">
+        <span>Portfolio</span>
+        <h2>Selected work across energy, business systems, UI, and networks.</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card glass-panel" data-aos="fade-up" data-tilt>
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80" alt="Solar panels for community grid app" loading="lazy">
+          <div><h3>Community Grid App</h3><p>A Flutter and Firebase app for smart community power sharing, usage tracking, billing summaries, and resident dashboards.</p><span>Flutter - Firebase - Firestore</span></div>
+          <div class="project-actions"><a href="https://github.com/yourusername" class="ripple"><i class="fa-brands fa-github"></i> GitHub</a><a href="#contact" class="ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a></div>
+        </article>
+        <article class="project-card glass-panel" data-aos="fade-up" data-tilt>
+          <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=900&q=80" alt="Renewable energy infrastructure" loading="lazy">
+          <div><h3>Solar Grid Management System</h3><p>A management dashboard for grid loads, inverter status, battery usage, limits, estimated bills, and admin monitoring.</p><span>Flutter - Firebase - Charts</span></div>
+          <div class="project-actions"><a href="https://github.com/yourusername" class="ripple"><i class="fa-brands fa-github"></i> GitHub</a><a href="#contact" class="ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a></div>
+        </article>
+        <article class="project-card glass-panel" data-aos="fade-up" data-tilt>
+          <img src="https://images.unsplash.com/photo-1587145820266-a5951ee6f620?auto=format&fit=crop&w=900&q=80" alt="Calculator and planning notes" loading="lazy">
+          <div><h3>Flutter Calculator</h3><p>A clean mobile calculator app with responsive layouts, polished microinteractions, and reliable arithmetic workflows.</p><span>Dart - Flutter - Material UI</span></div>
+          <div class="project-actions"><a href="https://github.com/yourusername" class="ripple"><i class="fa-brands fa-github"></i> GitHub</a><a href="#contact" class="ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a></div>
+        </article>
+        <article class="project-card glass-panel" data-aos="fade-up" data-tilt>
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80" alt="Network server racks" loading="lazy">
+          <div><h3>Networking Dashboard</h3><p>A monitoring interface for routers, switches, VLAN health, routing insights, uptime, and secure network operations.</p><span>JavaScript - Charts - CCNA</span></div>
+          <div class="project-actions"><a href="https://github.com/yourusername" class="ripple"><i class="fa-brands fa-github"></i> GitHub</a><a href="#contact" class="ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a></div>
+        </article>
+        <article class="project-card glass-panel" data-aos="fade-up" data-tilt>
+          <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=900&q=80" alt="Warehouse inventory shelves" loading="lazy">
+          <div><h3>Inventory Management System</h3><p>A Laravel and MySQL product system with stock control, user roles, searchable records, and reporting workflows.</p><span>Laravel - PHP - MySQL</span></div>
+          <div class="project-actions"><a href="https://github.com/yourusername" class="ripple"><i class="fa-brands fa-github"></i> GitHub</a><a href="#contact" class="ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a></div>
+        </article>
+        <article class="project-card glass-panel" data-aos="fade-up" data-tilt>
+          <img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=900&q=80" alt="Premium fragrance bottle" loading="lazy">
+          <div><h3>HR Scents Website</h3><p>A responsive fragrance brand website with refined product cards, smooth shopping flow, and elegant brand presentation.</p><span>HTML - CSS - JavaScript</span></div>
+          <div class="project-actions"><a href="https://github.com/engrtanveerali0005" class="ripple"><i class="fa-brands fa-github"></i> GitHub</a><a href="#contact" class="ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="experience">
+      <div class="section-heading" data-aos="fade-up">
+        <span>Experience</span>
+        <h2>Technical roles with a builder's mindset.</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item glass-panel" data-aos="fade-right"><span>01</span><h3>Flutter Developer</h3><p>Designing and developing mobile app interfaces, Firebase integrations, dashboards, and production-ready feature flows.</p></article>
+        <article class="timeline-item glass-panel" data-aos="fade-left"><span>02</span><h3>Freelance Web Developer</h3><p>Creating responsive websites, Laravel-backed systems, frontend animations, and business-ready digital experiences.</p></article>
+        <article class="timeline-item glass-panel" data-aos="fade-right"><span>03</span><h3>Networking Engineer</h3><p>Working with routing, switching, VLANs, OSPF, BGP fundamentals, troubleshooting, and network security practices.</p></article>
+      </div>
+    </section>
+
+    <section class="section credentials" id="education">
+      <div class="credential-grid">
+        <div>
+          <div class="section-heading left" data-aos="fade-up">
+            <span>Education</span>
+            <h2>Bachelor's Degree in Information Technology.</h2>
+          </div>
+          <article class="glass-panel credential-card" data-aos="fade-up"><i class="fa-solid fa-graduation-cap"></i><h3>Information Technology</h3><p>Strong foundation in software engineering, web systems, databases, networking, and applied problem solving.</p></article>
+        </div>
+        <div id="certificates">
+          <div class="section-heading left" data-aos="fade-up">
+            <span>Certifications</span>
+            <h2>Focused training in development and networks.</h2>
+          </div>
+          <div class="cert-list">
+            <article class="glass-panel cert-card" data-aos="fade-up"><i class="fa-brands fa-flutter"></i> Flutter Development</article>
+            <article class="glass-panel cert-card" data-aos="fade-up"><i class="fa-brands fa-laravel"></i> Laravel Development</article>
+            <article class="glass-panel cert-card" data-aos="fade-up"><i class="fa-solid fa-fire"></i> Firebase Development</article>
+            <article class="glass-panel cert-card" data-aos="fade-up"><i class="fa-solid fa-network-wired"></i> CCNA Networking</article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band" id="statistics">
+      <div class="stat" data-aos="fade-up"><strong data-counter="42">0</strong><span>Projects Completed</span></div>
+      <div class="stat" data-aos="fade-up"><strong data-counter="28">0</strong><span>Happy Clients</span></div>
+      <div class="stat" data-aos="fade-up"><strong data-counter="3">0</strong><span>Years Experience</span></div>
+      <div class="stat" data-aos="fade-up"><strong data-counter="4">0</strong><span>Certificates</span></div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="section-heading" data-aos="fade-up">
+        <span>Testimonials</span>
+        <h2>Trusted for clarity, polish, and reliable delivery.</h2>
+      </div>
+      <div class="testimonial-grid">
+        <article class="testimonial-card glass-panel" data-aos="fade-up"><p>"Tanveer translated our requirements into a polished app workflow with clean UI and dependable Firebase integration."</p><strong>Startup Founder</strong><span>Mobile App Client</span></article>
+        <article class="testimonial-card glass-panel" data-aos="fade-up"><p>"The website felt premium, loaded quickly, and gave our brand a professional digital presence from day one."</p><strong>Brand Owner</strong><span>Web Development Client</span></article>
+        <article class="testimonial-card glass-panel" data-aos="fade-up"><p>"His networking support was practical and calm. The VLAN and routing setup became easier to manage."</p><strong>Operations Lead</strong><span>Networking Client</span></article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-heading" data-aos="fade-up">
+        <span>Contact</span>
+        <h2>Let's build something fast, useful, and beautiful.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info glass-panel" data-aos="fade-right">
+          <a href="tel:+923186514280"><i class="fa-solid fa-phone"></i> +92-3186514280</a>
+          <a href="mailto:tanveeralidev0005@gmail.com"><i class="fa-solid fa-envelope"></i> tanveeralidev0005@gmail.com</a>
+          <span><i class="fa-solid fa-location-dot"></i> Pakistan</span>
+          <a href="https://github.com/engrtanveerali0005" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="https://www.linkedin.com/in/tanveer-ali-152019368/" target="_blank" rel="noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+          <a href="https://facebook.com/yourusername" target="_blank" rel="noreferrer"><i class="fa-brands fa-facebook"></i> Facebook</a>
+        </div>
+        <form class="contact-form glass-panel" data-aos="fade-left">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button class="btn btn-primary magnetic ripple" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="footer-brand">Tanveer Ali</a>
+    <p>Flutter Developer | Full Stack Web Developer | Networking Engineer | UI/UX Designer</p>
+    <div class="footer-social">
+      <a href="https://github.com/engrtanveerali0005" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/tanveer-ali-152019368/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://facebook.com/yourusername" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
